@@ -1,0 +1,22 @@
+# ===== Node / Express =====
+node_modules/
+.env
+.env.local
+.env.production
+
+# ===== Build files =====
+dist/
+build/
+
+# ===== Logs =====
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Editor =====
+.vscode/
+.idea/
